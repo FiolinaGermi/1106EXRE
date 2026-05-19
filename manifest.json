@@ -1,10 +1,10 @@
 {
-  "version": "2026.05.19.0753",
+  "version": "2026.05.19.0801",
   "base": "Gamedata",
   "files": [
     {
       "path": "db/weapon.db",
-      "md5": "d1fa23f78362c41c3818058476f8bf7c",
+      "md5": "4fff4bde218db2c74bb617c57374c415",
       "url": "https://raw.githubusercontent.com/FiolinaGermi/1106EXRE/new/main/Gamedata/db/weapon.db"
     },
     {
