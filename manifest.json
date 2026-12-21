@@ -1,5 +1,11 @@
 {
-  "version": "2026.12.21.1126",
+  "version": "2026.12.21.1421",
   "base": "Gamedata",
-  "files": []
+  "files": [
+    {
+      "path": "maps/compaign/1",
+      "md5": "b026324c6904b2a9cb4b88d6d61c81d1",
+      "url": "https://raw.githubusercontent.com/FiolinaGermi/1106EXRE/new/main/Gamedata/maps/compaign/1"
+    }
+  ]
 }
